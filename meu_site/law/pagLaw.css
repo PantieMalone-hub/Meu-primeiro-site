@@ -1,0 +1,48 @@
+html{
+    text-align: center;
+}
+figcaption{
+    font-size:20px
+}
+table{
+    text-align: center;
+}
+body {
+    background-image: url("https://wallpaper-house.com/data/out/12/wallpaper2you_577595.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Opcional: mantém a imagem fixa ao rolar */
+}
+h1{
+        background: linear-gradient(to right, paleturquoise, white);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+
+}
+h2{
+        background: linear-gradient(to right, #8D4004,orange);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+
+}
+h3{
+        background: linear-gradient(to right, paleturquoise, white);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+
+}
+.lado-esquerdo {
+    text-align: left;
+}
+
+.centro {
+    text-align: center;
+}
+
+.lado-direito {
+    text-align: right;
+}

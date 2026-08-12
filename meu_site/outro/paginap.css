@@ -1,0 +1,50 @@
+body{
+    background-color:rgb(42, 42, 109);
+    text-align: center;
+}
+header{
+    background: linear-gradient(to bottom, rgb(58, 93, 170), rgb(97, 161, 199));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+}
+section{
+    background-color: #e5e5cf;
+    border-width: 2px;
+    border-color: rgb(224, 206, 183);
+    border-radius: 4px;
+    margin-top: 6px;
+    margin-left: 500px;
+    margin-right: 500px;
+    padding: auto;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+img {
+  float: left;
+  margin-right: 15px; /* Adds space between image and text */
+  margin-bottom: 5px;
+}
+.arco_iris{
+    background-color: linear-gradient(
+        to right,
+        red,
+        yellow
+        green,
+        blue,
+        purple
+    );
+}
+.circulo{
+    background: radial-gradient(circle,blue,aliceblue);
+    border-radius:50%;
+    width:200px;
+    height:200px;
+    margin-top:10px;
+}
+.circulo{
+    background: radial-gradient(circle,blue,aliceblue);
+    border-radius:50%;
+    width:200px;
+    height:200px;
+    margin-top:10px;
+}

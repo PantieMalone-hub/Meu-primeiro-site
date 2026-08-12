@@ -1,0 +1,50 @@
+body {
+    /*tamanho da margem*/
+    margin: 0;
+    /*tamanho do fundo*/
+    height: 100vh;
+
+    background: repeating-linear-gradient(
+        to bottom,
+        #005721 0px,
+        #178371 1px,
+        #178371 3px,
+        black 1px,
+        black 2px,
+        black 3px,
+        black 4px,
+        rgb(255, 255, 255) 5px,
+        midnightblue 3px,
+        midnightblue 4px,
+        blue 5px,
+        midnightblue 5px,
+        rgb(0, 0, 121) 4px,
+        rgb(0, 0, 121) 5px,
+        rgb(0, 0, 121) 5px,
+        rgb(0, 0, 121) 6px
+
+    );
+
+    font-family: monospace;
+    text-align: center;
+
+    
+    min-height: 400vh;
+    margin: 0;
+    filter: brightness(1.8) contrast(1.5) saturate(1.5);
+}
+
+h2{
+    background: linear-gradient(to right, paleturquoise, white);
+    
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+}
+h1{
+    background: linear-gradient(to right, paleturquoise, white);
+    
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+}

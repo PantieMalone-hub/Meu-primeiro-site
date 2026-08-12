@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Barra de Pesquisa</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+         #barraPesquisa {
+    padding: 10px;
+    width: 300px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+         }
+        #listaItens { list-style: none; padding: 0; }
+        .item {
+    background: #f4f4f4;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 3px;
+}
+
+    </style>
+</head>
+<body>
+
+    <!-- Barra de Pesquisa -->
+    <input type="text" id="barraPesquisa" placeholder="Pesquisar itens..." onkeyup="filtrarItens()">
+
+    <!-- Lista de Itens -->
+    <ul id="listaItens">
+        <li class="item">HTML</li>
+        <li class="item">CSS</li>
+        <li class="item">JavaScript</li>
+        <li class="item">VS Code</li>
+        <li class="item">React</li>
+    </ul>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-image: repeating-radial-gradient(circle at 400px 460px, #213370, #355394 25px, #7bbaec 25px, #6c7fa5 50px);
+    background-attachment: fixed;
+    background-color:rgb(42, 42, 109);
+    text-align: center;
+}
+header{
+    background:#325a96;
+    border-width: 4px;
+    border-color: rgb(110, 150, 210);
+    border-radius: 6px;
+    margin-top: 50px;
+    max-width: 8000px;
+    margin: 6px auto;
+    margin-left:50px;
+    margin-right:50px;
+    padding: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+header h1{
+  font-family: "Smooch sans", sans-serif;
+  font-size:30px;
+  letter-spacing:20px;
+  font-weight:1000;
+  background: linear-gradient(to bottom, rgb(19, 29, 103), rgb(30, 61, 141));
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+  font-size:50px;
+}
+header h3{
+  font-family: "Roboto Mono", sans-serif;
+  font-size:5px;
+  letter-spacing:2px;
+  font-weight:1000;
+  background: linear-gradient(to bottom, rgb(144, 185, 247), rgb(80, 142, 223));
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+  font-size:50px;
+}
+.sec{
+    background-color: #e5e5cf;
+    border-width: 2px;
+    border-color: rgb(224, 206, 183);
+    border-radius: 4px;
+    margin-top: 10px;
+    margin-left: 2px;
+    margin-right: 2px;
+    padding: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+.coluna{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin: 50px auto;
+    max-width: 900px;
+}
+.content{
+    background: repeating-radial-gradient(rgb(70, 112, 175));
+    padding:15px;
+    border:2px solid;
+    border-radius: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+.mexe{
+    position: sticky; 
+    top: 0; 
+}
+.parado{
+    position: static;
+}
+a{
+    color:#d8ebfa;
+    text-decoration: none;
+    display: inline-block;
+}
+a:hover{
+    transform: scale(1.1);
+}
+h3{
+    color:#d8ebfa;
+    font-family:'Segoe UI', Tahoma, Verdana, sans-serif
+}
+.img2{
+
+}
+.card{
+    display:inline-block;
+    width:180px;
+    padding:12px;
+}
+.hero{
+    background-image:
+    linear-gradient(rgba(255, 0, 0, 0.089),rgba(0, 0, 255, 0.192)),
+    url('https://photos.fife.usercontent.google.com/pw/AP1GczNWt5yrNaTIgd0G1orMJrRB4k6Eyr3FOrmkvBnYeiBt4r3ogBL8OmQy=w1838-h919-s-no-gm?authuser=0');
+    background-size:cover;
+    background-position:center;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+.digi{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.line{
+    color:#d8ebfa;
+    font-family:'Segoe UI', Tahoma, Verdana, sans-serif;
+    font-size:3em;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 3px solid #d8ebfa;
+    width: 0;
+    display: inline-block;
+}
+
+/* animação (não começa sozinha) */
+.typing-animation{
+    animation: typing 4s steps(12) normal,
+               blinkCursor 500ms steps(12) infinite;
+}
+
+@keyframes typing{
+    0% { width: 0; }
+    40% { width: 21ch; }
+    60% { width: 21ch; }
+    100% { width: 0; }
+}
+
+@keyframes blinkCursor{
+    0% { border-right-color:#d8ebfa; }
+    50% { border-right-color:transparent; }
+    100% { border-right-color:#d8ebfa; }
+}
+
+/* imagem */
+.img-rotate{
+    width:200px;
+    cursor:pointer;
+    transition: transform 4.5s ease;
+}
+.bemvindo{
+    text-align: left;
+    margin-left: 20px;
+    margin-bottom:50px;
+}
+.rotating{
+    transform: rotate(360deg);
+}
+header p{
+    margin-bottom:50px;
+    margin-left:10px;
+}

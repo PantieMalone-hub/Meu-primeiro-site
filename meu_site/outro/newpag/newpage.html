@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Smooch+Sans:wght@100..900&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="newpage.css">
+    <title>Combinando gradientes com imagem</title>
+<script>
+function ativarEfeito(img){
+
+    // gira a imagem
+    img.classList.toggle("rotating");
+
+    // pega o texto
+    const texto = document.getElementById("texto");
+
+    // reinicia animação SEMPRE que clicar
+    texto.classList.remove("typing-animation");
+    void texto.offsetWidth; // força reset (muito importante)
+    texto.classList.add("typing-animation");
+}
+</script>
+</head>
+<body>
+<header>
+<div class="paint">
+<h1>Underwear</h1>
+<h3 style="font-size:x-larger">drawer</h3>
+<h4>(e minha página de posts principais)</h4>
+<div class="bemvindo">
+<img src="spiralbetty_1775069463308-removebg-preview.png" class="img-rotate" onclick="ativarEfeito(this)">
+<p class="line" id="texto">BEM VINDO!!!</p>
+</div>
+</div>
+</header> 
+<main>
+    <section class="coluna">
+        <div class="content">
+            <h3>
+                MEU SITE
+            </h3>
+            <a href="../biografia.html">sumário de biografias</a>
+            <br>
+            <br>
+            <a href="../resumo.html">Resumos</a>
+            <br>
+            <br>
+            <h3>
+                ME ENCONTRE EM OUTROS LUGARES
+            </h3>
+            <a href="https://www.tumblr.com/pantiemalone">Tumblr</a>
+            <br>
+            <br>
+            <a href="https://www.tiktok.com/@octopuspocus">tiktok</a>
+            <br>
+            <br>
+            <a href="https://discordapp.com/users/1392532973001375786">Discord</a>
+            <br>
+            <br>
+            <a href="https://br.pinterest.com/PantieMalone/">Pinterest</a>
+            <br>
+            <br>
+            <a href="pagina_principal.html">voltar para a página principal</a>
+        </div>
+        <div class="content">
+2
+        </div>
+        <div class="content">
+MEU PROJETO ATUAL:
+<br>
+<a
+        </div>
+    </section>
+</section>
+</main>
+</body>
+</html>

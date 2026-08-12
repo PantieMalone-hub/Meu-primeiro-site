@@ -1,0 +1,60 @@
+html{
+   scroll-behavior: smooth;
+}
+body{
+  font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 15px;
+  font-style: normal;
+  background-color:rgb(104, 9, 29);
+}
+header{
+    background-color:antiquewhite;
+    color:rgb(134, 49, 49);
+    padding:12px;
+}
+header p{
+  font-family: "Smooch Sans", sans-serif;
+  font-size:24px;
+  letter-spacing:5px;
+  
+}
+header h1{
+    font-family:"Montserrat",sans-serif;
+    font-size:15px;
+    letter-spacing:1px;
+}
+.destaque{
+    font-family:"Roboto Mono",monospace;
+    font-weight:700;
+}
+footer{
+    background-color:rgb(32, 1, 7);
+    color:rgb(179, 100, 100);
+    padding:12px;  
+}
+a{
+   color:brown 
+}
+section{
+    background-color:rgb(236, 216, 190);
+    color:rgb(116, 31, 45);
+    padding:12px; 
+    margin-top:12px;
+}
+.dois{
+    background-color:rgb(236, 216, 190);
+    color:rgb(116, 31, 45);
+    padding:12px; 
+    margin-top:0px;
+}
+.coment {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    padding: 20px;
+}
+.img2 {
+  float: left;
+  margin-right: 15px; /* Adds space between image and text */
+  margin-bottom: 5px;
+}

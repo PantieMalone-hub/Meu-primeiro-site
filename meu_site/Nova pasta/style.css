@@ -1,0 +1,26 @@
+body{
+        background:radial-gradient(circle,#093D77,#81D8D0);
+    border-radius:50%;
+    width:200px;
+    height:200px;
+    margin-top:10px;  
+}
+.hero{
+    background-image:linear-gradient(rgba(0, 0, 0, 0.342),rgba(48, 14, 0, 0.507)),url(https://static.wikia.nocookie.net/onepiece/images/5/55/Law%27s_Pre_Timeskip_Manga_Color_Scheme.png/revision/latest?cb=20240812155825&path-prefix=pt);
+    background-size:cover;
+    background-position:center;
+    width:cover;
+    height:100px;
+    padding:50px;
+    text-align:center;
+}
+a{
+color:antiquewhite;
+}
+a:hover{
+    transform:scale(1.1);
+    
+}
+.hero:hover{
+    transform:scale(1.05)
+}
